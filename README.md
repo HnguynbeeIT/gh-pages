@@ -476,3 +476,12 @@ You will need to utilize the `--` option to pass any additional arguments:
 ```
 
 See [Pull Request #368](https://github.com/tschaub/gh-pages/pull/368) for more information.
+
+---
+
+## Ownership, Maintenance & Copyright
+
+- **Owned & Operated by:** **Công ty HNT (HNT)**
+- **Author & Maintainer:** **[HnguynbeeIT](https://github.com/HnguynbeeIT)**
+
+© 2026 **Công ty HNT (HNT)**. All ownership, operational, and copyright rights for this repository are held by **Công ty HNT (HNT)**, authored and maintained by **HnguynbeeIT**.
